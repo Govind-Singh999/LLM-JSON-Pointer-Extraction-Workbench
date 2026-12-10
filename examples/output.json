@@ -1,0 +1,13 @@
+{
+  "results": [
+    {
+      "pointer": "/a/1",
+      "found": true,
+      "value": null
+    },
+    {
+      "pointer": "/a/2",
+      "found": false
+    }
+  ]
+}
